@@ -1,0 +1,117 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    background-color: #0B0514; /* Deep Void Purple */
+    font-family: system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(26, 13, 42, 0.75); 
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 0, 127, 0.15);
+    padding: 15px 40px;
+    margin: 15px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+
+h2 {
+    color: #EAEAEA;
+    font-size: 24px;
+    letter-spacing: 1px;
+    text-shadow: 0 0 10px rgba(234, 234, 234, 0.2);
+}
+
+
+ul {
+    display: flex;
+    list-style-type: none;
+    gap: 35px; 
+}
+
+
+li {
+    color: #C5C6C7; 
+    font-weight: 500;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s ease; 
+}
+
+
+li:hover {
+    color: #FF007F; 
+    text-shadow: 0 0 8px #FF007F, 0 0 20px #FF007F; 
+}
+
+
+button {
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    border: 2px solid #FF007F;
+    background-color: transparent;
+    color: #FF007F;
+    padding: 10px 24px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 0 10px rgba(255, 0, 127, 0.1);
+}
+
+
+button:hover {
+    background-color: rgba(255, 0, 127, 0.15); 
+    color: #FFFFFF;
+    text-shadow: 0 0 8px #FF007F; 
+    box-shadow: 0 0 25px #FF007F, inset 0 0 10px rgba(255, 0, 127, 0.4); 
+}
+
+.hero-container{
+    display: flex;
+    color: #C5C6C7;
+    min-height: 90vh;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.hero-text-side{
+    width: 40vw;
+    display: flex;
+    flex-direction: column; 
+    gap: 25px;
+}
+
+h1{
+    color: #FFFFFF; 
+    font-size: 42px;
+    letter-spacing: 1px;
+    line-height: 1.3;
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+}
+
+p{
+    letter-spacing: 1px;
+}
+
+.nav-btn{
+    align-self: flex-start;
+}
+
+
+.hero-emoji{
+    font-size: 200px;
+    text-shadow: 0 0 8px #FF007F;
+}
